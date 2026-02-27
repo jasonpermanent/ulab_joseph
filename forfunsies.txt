@@ -1,0 +1,3 @@
+drink: water
+food spot: my oh my
+hobby: rubik's cube
